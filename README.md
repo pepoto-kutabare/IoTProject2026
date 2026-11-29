@@ -19,4 +19,8 @@ This file contains the Certificate Authority (CA) certificate used by the ESP32 
 
 **5. mqtt_database.py – Raspberry Pi Python**
 
-This file materializes the MQTT broker with Mosquitto, authencitates TLS certificate signatures when the client tries to connect and creates a listening loop for the ESP32 messages.
+This file materializes the MQTT broker with Mosquitto, authencitates TLS certificate signatures when the client tries to connect and creates a listening loop for the ESP32 messages. It also creates a SQLite database to store readings.
+
+**6. sqlite_to_azure.py - Raspberry Pi Python**
+
+This script retrieves new sensor measurements from the Raspberry Pi's SQLite database and sends them to Azure IoT Hub as JSON messages, including the sensor values and timestamps. It makes use of tracking of the last successfully sent database ID to avoid resending old measurements, repeats the process every two seconds. It safely disconnects from Azure when stopped.
