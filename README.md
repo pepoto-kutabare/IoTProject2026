@@ -17,3 +17,6 @@ This file is used for the ESP32's initial startup configuration and performs a g
 
 This file contains the Certificate Authority (CA) certificate used by the ESP32 to verify the identity of the MQTT broker. It helps establish a trusted, encrypted connection and protects communication between the ESP32 and the broker. We are aware that in any practical and industrial settings posting it out in the open is a detrimental mistake, but in this specific case it is published here for the sake of assessment of our work.
 
+**5. mqtt_database.py – Raspberry Pi Python**
+
+This file materializes the MQTT broker with Mosquitto, authencitates TLS certificate signatures when the client tries to connect and creates a listening loop for the ESP32 messages.
