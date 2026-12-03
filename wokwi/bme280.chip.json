@@ -1,0 +1,11 @@
+{
+  "name": "bme280",
+  "author": "Arvind Patil",
+  "pins": [
+    "VCC",
+    "GND",
+    "SDA",
+    "SCL"
+  ],
+  "controls": []
+}
