@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "author": "Arvind Patil",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 14.3, "left": -62.6, "attrs": {} },
+    { "type": "chip-bme280", "id": "chip1", "top": 106.62, "left": 120, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "chip1:VCC", "esp:3V3", "red", [ "h-48", "v57.6", "h19.2", "v9.6", "h-67.2", "v-9.6" ] ],
+    [ "chip1:GND", "esp:GND.1", "black", [ "h-57.6", "v28.8" ] ],
+    [ "chip1:SCL", "esp:D22", "green", [ "h21.01", "v-48" ] ],
+    [ "chip1:SDA", "esp:D21", "green", [ "v0", "h11.41", "v-38.4" ] ]
+  ],
+  "dependencies": {}
+}
