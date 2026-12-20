@@ -32,3 +32,7 @@ This script retrieves new sensor measurements from the Raspberry Pi's SQLite dat
 **8. appette.py – Raspberry Pi Sensor Dashboard**
 
 This file implements an interactive web-based dashboard using Streamlit to visualize and analyze the environmental measurements collected by the BME280 sensor and stored in the Raspberry Pi's SQLite database. It is stored inside the Raspberry Pi. It retrieves temperature, humidity and atmospheric pressure readings directly from the database. Those values get monitored the latest  through gauge indicators and time-series graphs. The dashboard provides several time-frame filtering options such as from the  last 15 minutes to the last 30 days, as well as custom date selection. It automatically refreshes every five seconds to display newly recorded measurements. It can also show the underlying received measurement data in tabular form. 
+
+**9. sensor_data.db - SQLite Database File**
+
+The database and table gets created here
