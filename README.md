@@ -1,5 +1,6 @@
 # IoTProject2026
  Micropython script to send BME280 data to a MQTT broker with TLS certificate handling. Project by Petar Kolev and Mohammad Najifazirini.
+
 **1. wokwi folder – Main ESP32 Program**
 
 This folder contains the Wokwi simulation of the ESP32 microcontroller connected to a BME280 environmental sensor. [Wokwi](https://wokwi.com/) is a free-access online microelectronics emulator. Here a Logic Analyzer is incorporated to capture and monitor the digital communication signals between the ESP32 and the sensor, particularly the I²C (SDA and SCL) lines. The captured signals are intended to be exported and subsequently analyzed using PulseView, allowing a closer examination of the communication protocol, signal timing and data transmission between the devices. One can copy paste all the files into the website to get the files we used, export into .vcd and paste into PulseView to examine simulated I2C communicaiton. It is a nice emulated alternative for individuals who do not have all the needed physical devices at hand
