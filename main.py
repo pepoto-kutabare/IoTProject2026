@@ -1,73 +1,4 @@
-""""
-import bme280
-import machine
-from machine import I2C, Pin
-import time
-import network
-from umqtt.simple import MQTTClient
 
-    #################
-    #      BME
-    #################
-i2c = I2C(0, scl=Pin(22), sda=Pin(21), freq=400000)
-bme = bme280.BME280(i2c)
-
-    #################
-    #      WIFI
-    #################
-
-ssid = "MAHTAB 1982"
-password = "1065T0$c"
-
-wifi = network.WLAN(network.STA_IF)
-wifi.active(True)
-wifi.connect(ssid, password)
-
-while not wifi.isconnected():
-    print("\nConnecting...")
-    time.sleep(1)
-
-print("\nConnected!")
-print(wifi.ifconfig())
-
-    #################
-    #     MQTT
-    #################
-    
-mqtt_server = "192.168.137.138"
-client = MQTTClient("ESP32", mqtt_server)
-client.connect()
-
-print("\nConnected to MQTT broker!\n")
-
-
-
-while True:
-    
-    #################
-    #      BME
-    #################
-    
-    bme.read()
-    
-    data = ("Temprature: " + str(bme.temperature)+
-           "\nPressure: " + str(bme.pressure)+
-           "\nhumidity: " + str(bme.humidity)+"\n")
-    
-    print(data)
-    
-    #################
-    #     MQTT
-    #################
-    
-    client.publish(b"esp32/bme280", data.encode())
-    
-    
-    time.sleep(2)
-    
-######################
-
-"""
 import ntptime
 import bme280
 import machine
@@ -88,8 +19,8 @@ bme = bme280.BME280(i2c)
 #      WIFI
 #################
 
-ssid = "MAHTAB 1982"
-password = "1065T0$c"
+ssid = #INSERT SSID
+password = #INSERT PASSWORD
 
 wifi = network.WLAN(network.STA_IF)
 wifi.active(True)
@@ -122,7 +53,7 @@ except Exception as e:
 #    MQTT / TLS
 #################
 
-mqtt_server = "192.168.137.138"
+mqtt_server = #INSERT IP HERE
 mqtt_port = 8883
 
 # Load the CA certificate stored on the ESP32
