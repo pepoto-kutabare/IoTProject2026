@@ -9,8 +9,8 @@ import config
 from azure.iot.device import IoTHubDeviceClient, Message
 
 
-DB = "/home/pemo/sensor_data.db"
-STATE_FILE = "/home/pemo/minoriot-setup/azure_last_id.txt"
+DB = "/home/#USERNAME/sensor_data.db"
+STATE_FILE = "/home/#USERNAME/minoriot-setup/azure_last_id.txt"
 
 
 def get_last_id():
