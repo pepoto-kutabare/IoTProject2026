@@ -70,8 +70,8 @@ client = MQTTClient(
     client_id="ESP32",
     server=mqtt_server,
     port=mqtt_port,
-    user="pemo",
-    password="hama",
+    user=#MQTT BROKER PASSWORD,
+    password=#MQTT BROKERE PASSWORD,
     ssl=True,
     ssl_params=ssl_params
 )
